@@ -6,7 +6,12 @@ import { List } from './markdown/blocks/list/List';
 import { Paragraph } from './markdown/blocks/paragraph/Paragraph';
 import { Quote } from './markdown/blocks/quote/Quote';
 import { Rule } from './markdown/blocks/rule/Rule';
-import { Arrow, InlineCode, Link } from './markdown/inline/InlineElements';
+import {
+  Arrow,
+  Emphasis,
+  InlineCode,
+  Link,
+} from './markdown/inline/InlineElements';
 import { parseBlocks } from './markdown/parser';
 import { parseInline } from './markdown/inline/parse';
 
@@ -26,7 +31,7 @@ function inline(value: string): ReactNode[] {
       case 'strong':
         return <strong key={index}>{prose(token.value)}</strong>;
       case 'emphasis':
-        return <em key={index}>{prose(token.value)}</em>;
+        return <Emphasis key={index}>{prose(token.value)}</Emphasis>;
       case 'code':
         return <InlineCode key={index}>{token.value}</InlineCode>;
       case 'link':

@@ -13,6 +13,10 @@ export const Link = styled.a`
   text-underline-offset: 0.16em;
 `;
 
+export const Emphasis = styled.em`
+  font-style: italic;
+`;
+
 export const Arrow = styled.span`
   display: inline-block;
   transform: translateY(0.08em);

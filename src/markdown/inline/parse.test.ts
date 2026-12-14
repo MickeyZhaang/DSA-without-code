@@ -43,6 +43,15 @@ describe('parseInline', () => {
     ]);
   });
 
+  it('parses underscore emphasis text', () => {
+    expect(parseInline('_emphasized_')).toEqual([
+      {
+        type: 'emphasis',
+        value: 'emphasized',
+      },
+    ]);
+  });
+
   it('parses code text', () => {
     const res = parseInline('`code block`');
     expect(res).toEqual([{ type: 'code', value: 'code block' }]);

@@ -19,7 +19,7 @@ export function parseInline(value: string): InlineToken[] {
       };
     }
 
-    if (piece.startsWith('*')) {
+    if (piece.startsWith('*') || piece.startsWith('_')) {
       return {
         type: 'emphasis',
         value: piece.slice(1, -1),
