@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Check, Clipboard } from '@asyncing/icons';
-import { styled } from '@asyncing/styled';
+import { Check, Clipboard } from '@dsa-without-code/icons';
+import { styled } from '@dsa-without-code/styled';
 
 const Frame = styled.figure`
   background: ${({ theme }) => theme.color.codeBackground};

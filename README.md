@@ -1,4 +1,4 @@
-# Asyncing
+# DSA Without Code
 
 A client-only Markdown textbook built with React and TypeScript.
 

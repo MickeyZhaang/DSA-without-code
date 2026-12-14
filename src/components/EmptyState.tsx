@@ -1,4 +1,4 @@
-import { styled } from '@asyncing/styled';
+import { styled } from '@dsa-without-code/styled';
 
 const Container = styled.main`
   align-items: center;

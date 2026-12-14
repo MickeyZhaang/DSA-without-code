@@ -1,4 +1,4 @@
-import { styled } from '@asyncing/styled';
+import { styled } from '@dsa-without-code/styled';
 
 const Element = styled.hr`
   border: 0;

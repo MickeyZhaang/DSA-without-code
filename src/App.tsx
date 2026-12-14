@@ -24,8 +24,8 @@ function Textbook() {
 
   useEffect(() => {
     document.title = activeChapter
-      ? `${activeChapter.title} · Asyncing`
-      : 'Asyncing';
+      ? `${activeChapter.title} · DSA Without Code`
+      : 'DSA Without Code';
   }, [activeChapter]);
 
   useLayoutEffect(() => {

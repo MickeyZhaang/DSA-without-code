@@ -1,7 +1,7 @@
 import { forwardRef } from 'react';
 import type { Chapter } from '../chapters';
 import { Markdown } from '../Markdown';
-import { styled } from '@asyncing/styled';
+import { styled } from '@dsa-without-code/styled';
 
 const Reader = styled.main`
   margin: 0 auto;

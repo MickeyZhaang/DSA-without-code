@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { styled } from '@asyncing/styled';
+import { styled } from '@dsa-without-code/styled';
 
 const Shell = styled.div`
   display: grid;

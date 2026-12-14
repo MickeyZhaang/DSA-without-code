@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import type { Chapter } from '../chapters';
-import { styled } from '@asyncing/styled';
+import { styled } from '@dsa-without-code/styled';
 
 const Overlay = styled.button`
   background: rgba(36, 34, 30, 0.22);
@@ -126,7 +126,7 @@ export function TextbookSidebar({
         role={isOpen ? 'dialog' : undefined}
       >
         <Wordmark href="#/" onClick={() => isOpen && onClose()}>
-          ASYNCING
+          DSA WITHOUT CODE
         </Wordmark>
         <Label>Navigate...</Label>
         <Navigation aria-label="Chapters">

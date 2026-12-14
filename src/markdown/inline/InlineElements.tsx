@@ -1,4 +1,4 @@
-import { styled } from '@asyncing/styled';
+import { styled } from '@dsa-without-code/styled';
 
 export const InlineCode = styled.code`
   background: ${({ theme }) => theme.color.inlineCode};
