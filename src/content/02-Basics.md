@@ -19,7 +19,7 @@ The idea is that we have to execute a step forward to make progress up/down the 
 
 ## Generality
 
-We will continue to use the term _some_ like to describe _something_ as something generic. A fork is a something, but so is a spoon, and a pumpkin for that matter. This is what we would like to call "spekaing generally" when we are not referring to a specific thing but rather any possible thing in itself.
+We will continue to use the term _some_ like to describe _something_ as generically defined. A fork is a something, but so is a spoon, and a pumpkin for that matter. This is what we would like to call "spekaing generally" when we are not referring to a specific thing but rather any possible thing in itself.
 
 ## Abstraction
 
@@ -27,9 +27,9 @@ Abstraction is like being vague, sometimes when asked about some of my friends -
 
 ## Collection
 
-We all collect things, my CS degree is collecting dust as we speak and most normal people collect items they like. A collection is just a... well collection of items. A bag of apples collects apples, and more generically we can say a bag collects _something_ -- ideally that _something_ is the same because no one likes to mix apples and oranges right? Or just me...
+We all collect things, my CS degree is collecting dust as we speak and most normal people collect items they like. A collection is just a... well collection of items. A bag of apples collects apples, and more generically we can say a bag collects _something_ -- ideally that _something_ is the same because no one likes to mix apples and oranges right? Or is that just me...
 
-Regardless, the idea is that we can generically store _something_ in _some collection_ where _something_ is ideally uniformly identified as a collection of exactly that _something_ and nothing else, i.e. a collection of apples, coins, etc...
+Regardless, the idea is that we can generically store _something_ in _some collection_ where _something_ is ideally uniformly identified as a type of exactly that _something_ and nothing else, i.e. a collection of apples, coins, etc... in which that collection holds only apples, coins, etc... respectively
 
 ## Time Complexity
 
