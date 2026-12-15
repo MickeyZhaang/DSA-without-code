@@ -52,6 +52,19 @@ describe('parseInline', () => {
     ]);
   });
 
+  it('parses underscore emphasis after a number', () => {
+    expect(parseInline('2_N_')).toEqual([
+      {
+        type: 'text',
+        value: '2',
+      },
+      {
+        type: 'emphasis',
+        value: 'N',
+      },
+    ]);
+  });
+
   it('parses code text', () => {
     const res = parseInline('`code block`');
     expect(res).toEqual([{ type: 'code', value: 'code block' }]);

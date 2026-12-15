@@ -7,7 +7,7 @@ export type InlineToken =
 
 export function parseInline(value: string): InlineToken[] {
   const pattern =
-    /(\*\*[^*]+\*\*|\*[^*]+\*|(?<![\w_])_[^_]+_(?![\w_])|`[^`]+`|\[[^\]]+\]\([^\s)]+\))/g;
+    /(\*\*[^*]+\*\*|\*[^*]+\*|_[^_]+_|`[^`]+`|\[[^\]]+\]\([^\s)]+\))/g;
 
   const pieces: string[] = value.split(pattern).filter(Boolean);
 
