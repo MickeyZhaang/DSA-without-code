@@ -53,11 +53,17 @@ And so we can say to climb _N_ stairs -- assuming we maintain a steady pace (no 
 
 Now that we've identified what a collection is, how is it that we can look through a given collection of items? Well if I had a bag of apples and wanted to check if it was a good bag of apples i.e. no worms in any given apple -- I would necessarily have to look through all apples in a given collection.
 
-And so, if we had _some_ number of apples, _N_ apples_, then looking thorugh every apple would take O(_N_) time because we have to look at all _N_ apples.
+And so, if we had _some_ number of apples, _N_ apples, then looking thorugh every apple would take O(_N_) time because we have to look at all _N_ apples. So to look through every apple, we'd have to loop through our collection and inspect each apple at a time until we have looked at every apple. Essentially the idea of doing _some_ amount of work per loop to make progress toward a stopping condition -- sound familiar?
 
 ## Maps
 
-## References and Storage
+Guess what, there are different ways to collect things! We are now looking more towards what are some specialized collections that allow us to more efficiently do _some_ work. Think of maps as a bookmark in a book where we can say that the book is a collection of pages. We bookmark every single page and each page holds _some_ information.
+
+Formally we can say a bookmark is a "key" that maps to a "value" which is the collection of words on that page. Most notably, "value" can be a singular value or a collection of values, or even a collection of a collection of values... and so on
+
+The main takeaway is that the bookmark let's us immediately find a specific page which is more efficient than looking through every page until we find the specific page we were looking for
+
+## References
 
 ## Functions
 
