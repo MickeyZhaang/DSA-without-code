@@ -7,33 +7,35 @@ order: 1
 
 > Often times, the most important practice in life is naming things that we know and moving forwards one step at a time...
 
-Here is a brief run down of what the book will entail... that is, topics that will eventually build off of each other but I will firstly present them in a friendly way. Mainly because I personally like knowing what sort of pain I'm going to get myself into beforehand.
+Here is a brief run down of what the book will entail... that is, topics that will eventually build off of each other but I will firstly present them in a friendly way. Mainly because I personally like knowing what sort of pain I'm going to get myself into beforehand
 
 I'll keep it brief for each, nothing technical but also keep an open mind on the ideas shared rather than drilling the concepts like flashcards. Please.
 
 ## Sequential Execution
 
-Imagine stairs, we can climb one step, two step, however many steps at a time but the idea is that we needed to start somewhere (hopefully from the bottom), sometimes we might need to skip some stairs because someone spilled their drink, and sometimes we may find ourselves falling down the stairs because we stepped wrong and -- with sudden realization -- have to reclimb back to where we were with renewed vigor.
+Imagine stairs, we can climb one step, two step, however many steps at a time but the idea is that we needed to start somewhere (hopefully from the bottom), sometimes we might need to skip some stairs because someone spilled their drink, and sometimes we may find ourselves falling down the stairs because we stepped wrong and -- with sudden realization -- have to reclimb back to where we were with renewed vigor
 
-The idea is that we have to execute a step forward to make progress up/down the stairs and to hopefully eventually stop beacuse no one wants to climb stairs forever.
+The idea is that we have to execute a step forward to make progress up/down the stairs and to hopefully eventually stop beacuse no one wants to climb stairs forever
 
 ## Generality
 
-We will continue to use the term _some_ like to describe _something_ as generically defined. A fork is a something, but so is a spoon, and a pumpkin for that matter. This is what we would like to call "spekaing generally" when we are not referring to a specific thing but rather any possible thing in itself.
+We will continue to use the term _some_ like to describe _something_ as generically defined. A fork is a something, but so is a spoon, and a pumpkin for that matter. This is what we would like to call "spekaing generally" when we are not referring to a specific thing but rather any possible thing in itself
 
-We can also draw on the basics of Algebra as most of us recall that f(x) = 2x where x is what we call a variable (more on variables later) but x could be any number.
+We can also draw on the basics of Algebra as most of us recall that f(x) = 2x where x is what we call a variable (more on variables later) but x could be any number
 
 Don't be scared of _some_, treat it as a placeholder for now until we explore it more thoroughly
 
 ## Abstraction
 
-Abstraction is like being vague, sometimes when asked about some of my friends -- I personally leave out identifying characteristics like name, gender, etc... Obviously in terms of communication, that's not ideal but the whole thing is that if I were communicating to a person about a friend for reasons of say grabbing dinner, I don't need to tell them my friend's blood type. It's all about choosing what to abstract/leave out in what context
+Abstraction is like being vague or "speaking generally", sometimes when asked about some of my friends -- I personally leave out identifying characteristics like name, gender, etc... Obviously in terms of communication, that's not ideal but the whole thing is that if I were communicating to a person about a friend for reasons of say grabbing dinner, I don't need to tell them my friend's blood type.
+
+It's all about choosing what to abstract/leave out in whichever context. With abstraction, we prioritize interchangeability and dynamicity for sake of simplicity
 
 ## Recursion
 
-We often break down larger tasks into smaller and smaller tasks so to make our lives easier. If we want to make it a goal to climb 1000 stairs, we have to first identify when we have reached that goal (what we call a stopping condition) and how we approach climbing 1000 stairs to begin with.
+We often break down larger tasks into smaller and smaller tasks so to make our lives easier. If we want to make it a goal to climb 1000 stairs, we have to first identify when we have reached that goal (what we call a stopping condition) and how we approach climbing 1000 stairs to begin with
 
-We can fundamentally break it down into this idea: at any given step, we have to take a step forward -- that's our smaller subgoal which we can achieve. When do we stop? Well when we've climbed 1000 steps of course! It's all about breaking down problems into subproblems we can solve repeatedly, and making progress after solving any subproblem so that we can stop eventually.
+We can fundamentally break it down into this idea: at any given step, we have to take a step forward -- that's our smaller subgoal which we can achieve. When do we stop? Well when we've climbed 1000 steps of course! It's all about breaking down problems into subproblems we can solve repeatedly, and making progress after solving any subproblem so that we can stop eventually
 
 ## Collections
 
@@ -57,7 +59,7 @@ And so, if we had _some_ number of apples, _N_ apples, then looking thorugh ever
 
 ## Maps
 
-Guess what, there are different ways to collect things! We are now looking more towards what are some specialized collections that allow us to more efficiently do _some_ work. Think of maps as a bookmark in a book where we can say that the book is a collection of pages. We bookmark every single page and each page holds _some_ information.
+Guess what, there are different ways to collect things! We are now looking more towards what are some specialized collections that allow us to more efficiently do _some_ work. Think of maps as bookmarks in a book where we can say that the book is a collection of pages. We bookmark every single page and each page holds _some_ information.
 
 Formally we can say a bookmark is a "key" that maps to a "value" which is the collection of words on that page. Most notably, "value" can be a singular value or a collection of values, or even a collection of a collection of values... and so on
 
