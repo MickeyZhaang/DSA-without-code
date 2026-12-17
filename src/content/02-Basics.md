@@ -53,7 +53,7 @@ And so we can say to climb _N_ stairs -- assuming we maintain a steady pace (no 
 
 ## Loops
 
-Now that we've identified what a collection is, how is it that we can look through a given collection of items? Well if I had a bag of apples and wanted to check if it was a good bag of apples i.e. no worms in any given apple -- I would necessarily have to look through all apples in a given collection.
+Now that we've identified what a collection is, how is it that we can look through a given collection of items? Well if I had a bag of apples and wanted to check if it was a good bag of apples i.e. no worms in any given apple -- I would necessarily have to look through all apples in a given collection
 
 And so, if we had _some_ number of apples, _N_ apples, then looking thorugh every apple would take O(_N_) time because we have to look at all _N_ apples. So to look through every apple, we'd have to loop through our collection and inspect each apple at a time until we have looked at every apple. Essentially the idea of doing _some_ amount of work per loop to make progress toward a stopping condition -- sound familiar?
 
@@ -66,6 +66,10 @@ Formally we can say a bookmark is a "key" that maps to a "value" which is the co
 The main takeaway is that the bookmark let's us immediately find a specific page which is more efficient than looking through every page until we find the specific page we were looking for
 
 ## References
+
+When we reference something, it's almost as if we point a finger or arrow to _something_ to say that "this is what we are talkin about".
+
+Oftentimes, we will use named variables to store references/information. Long story short, references point towards _something_ and oftentimes we use arrows.
 
 ## Functions
 
