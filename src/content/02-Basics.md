@@ -73,7 +73,15 @@ Oftentimes, we will use named variables to store references/information. Long st
 
 ## Functions
 
+Recall f(_N_) = 2_N_, we call f(_N_) a function of _N_, specifically here 2_N_. The idea is using generality i.e. the placeholder _N_ to accomodate dynamic values -- for our purposes we shall call it a generalization of work done.
+
+We oftentimes also abstract excessive logic into their own functions. Essentially black-boxing logic and naming it to make larger sequences of easier to read. Given _some_ deterministic input, we expect exactly _some_ deterministic output for all inputs. That is the point of functions
+
 ## Searching
+
+Remember the example of checking if a bag of apples was good? That was a form of searching to see if any given apple had a worm in it which is equivalent to searching every apple and seeing if it was good. Searching usually requires looking through every single element in a given collection, and logic usually dictates when we can stop.
+
+Though, if we can make assumptions about or if we know certain facts about the collection, then we can reduce our search space in our favor.
 
 ## Sorting
 
