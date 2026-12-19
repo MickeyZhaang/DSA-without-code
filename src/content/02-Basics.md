@@ -85,4 +85,8 @@ Though, if we can make assumptions about or if we know certain facts about the c
 
 ## Sorting
 
+Still using the bag of apples example, we can sort a bag of apples based on size. The result would be a visual representation where either the smallest apple to largest or vice versa. Simply put, we sort thing every day. Though it gets more interesting when not done by a human being...
+
 ## Correctness
+
+How do we know if we actually determined if a bag of apples was good or not? 
