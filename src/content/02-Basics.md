@@ -89,4 +89,6 @@ Still using the bag of apples example, we can sort a bag of apples based on size
 
 ## Correctness
 
-How do we know if we actually determined if a bag of apples was good or not? 
+How do we know if we actually determined if a bag of apples was good or not? Well... we first had to define what it meant foa bag of apples to be good, then we checked that bag of apples did in fact satisfy our definition, therefore it is a good bag of apples.
+
+What we did there was arguing why we were right with obvious hand waving, we don't have to worry too much about it for now. But know that you will probably end up arguing with yourself a lot in this book.
